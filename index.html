@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kreeve – Kreative Events</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Kreeve – Kreative Events</h1>
+<p>Töpfern • Kerzen • Keramik bemalen • DIY Workshops</p>
+</header>
+
+<nav>
+<a href="#workshops">Workshops</a>
+<a href="#inspiration">Keramik Inspiration</a>
+<a href="#calendar">Kalender</a>
+<a href="#booking">Buchung</a>
+<a href="#locations">Räumlichkeiten</a>
+</nav>
+
+<section id="workshops">
+<h2>Workshops</h2>
+
+<div class="card"><h3>Töpfer Workshop</h3><p>Preis: wird festgelegt</p></div>
+<div class="card"><h3>Kerzen Workshop</h3><p>Preis: wird festgelegt</p></div>
+<div class="card"><h3>Keramik bemalen</h3><p>Preis: wird festgelegt</p></div>
+
+</section>
+
+<section id="inspiration">
+
+<h2>Keramik Inspiration</h2>
+
+<p>
+Inspiration durch handgemachte Keramikstücke von
+<a href="https://www.etsy.com/shop/lotuslivingdeko/" target="_blank">
+LotusLivingDeko (Etsy)
+</a>
+</p>
+
+<p>
+Alles handgemachte Keramiksachen – können sowohl beim Anbieter gekauft
+werden als auch unter Anleitung in unseren Workshops selbst erstellt werden.
+</p>
+
+<div class="gallery">
+<img src="images/mama.webp">
+<img src="images/christmas.webp">
+<img src="images/tray.webp">
+<img src="images/elephant.webp">
+<img src="images/wedding.webp">
+<img src="images/family.webp">
+<img src="images/candle.webp">
+<img src="images/home.webp">
+</div>
+
+</section>
+
+<section id="calendar">
+<h2>Workshop Kalender</h2>
+<div id="calendarGrid"></div>
+</section>
+
+<section id="booking">
+
+<h2>Teilnahme eintragen</h2>
+
+<form>
+<label>Name</label>
+<input type="text">
+
+<label>Personen (inkl. Kinder)</label>
+<input type="number" min="1" max="20">
+
+<label>Workshop</label>
+<select>
+<option>Töpfer Workshop</option>
+<option>Kerzen Workshop</option>
+<option>Keramik bemalen</option>
+</select>
+
+<label>Ort</label>
+<select id="locationSelect"></select>
+
+<label>Datum</label>
+<input type="date">
+
+<label>Was bringst du zu essen mit?</label>
+<input type="text">
+
+<button type="submit">Eintragen</button>
+
+</form>
+
+</section>
+
+<section id="locations">
+<h2>Räumlichkeiten</h2>
+<ul id="locationList"></ul>
+</section>
+
+<footer>
+<p>© 2026 Kreeve – Kreative Events</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
